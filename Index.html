@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qari Waleed Abbas Online Quran Academy</title>
+
+<meta name="description" content="Learn Quran Online with Tajweed, Hifz, Tafseer. Classes for kids & adults worldwide.">
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(45deg, #0a5c36, #128c7e);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+section {
+    padding: 40px;
+}
+
+h2 {
+    color: #0a5c36;
+}
+
+.btn {
+    background: #25D366;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.course {
+    background: #f4f4f4;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid .course {
+    flex: 1 1 250px;
+}
+
+.testimonial {
+    background: #eee;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #0a5c36;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+footer {
+    background: #0a5c36;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Qari Waleed Abbas Online Quran Academy</h1>
+    <p>Learn Quran Online with Expert Teachers Worldwide</p>
+    <a class="btn" href="https://wa.me/923212990468">Join via WhatsApp</a>
+</header>
+
+<section>
+<h2>📖 About Us</h2>
+<p>
+ہم قرآن پاک کی تعلیم جدید اور آسان طریقے سے فراہم کرتے ہیں۔
+بچوں اور بڑوں کے لیے خصوصی آن لائن کلاسز، تجوید، حفظ اور فہم القرآن کے ساتھ۔
+</p>
+</section>
+
+<section>
+<h2>📚 Our Courses</h2>
+<div class="grid">
+<div class="course">نورانی قاعدہ</div>
+<div class="course">نماز کورس</div>
+<div class="course">ناظرہ قرآن</div>
+<div class="course">حفظ القرآن</div>
+<div class="course">تجوید کورس</div>
+<div class="course">تفسیر القرآن</div>
+<div class="course">فہم القرآن</div>
+</div>
+</section>
+
+<section>
+<h2>💰 Fee Structure</h2>
+<p><b>پاکستان:</b> 7000 PKR / Month</p>
+<p><b>International:</b> 35 USD / Month</p>
+</section>
+
+<section>
+<h2>🎥 Free Demo Class</h2>
+<p>ہماری مفت ڈیمو کلاس حاصل کریں اور ہمارے طریقہ تدریس کو دیکھیں</p>
+<a class="btn" href="https://wa.me/923212990468">Book Free Demo</a>
+</section>
+
+<section>
+<h2>⭐ Testimonials</h2>
+<div class="testimonial">"Best Quran academy, teachers are very professional!"</div>
+<div class="testimonial">"My kids improved Tajweed in just 2 months"</div>
+<div class="testimonial">"Highly recommended for international students"</div>
+</section>
+
+<section>
+<h2>📝 Registration Form</h2>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="text" id="phone" placeholder="WhatsApp Number" required>
+<textarea id="course" placeholder="Which Course?" required></textarea>
+<button class="btn" type="submit">Submit</button>
+</form>
+
+</section>
+
+<footer>
+<p>📞 WhatsApp: +923212990468</p>
+<p>© 2026 Qari Waleed Abbas Quran Academy</p>
+</footer>
+
+<script>
+function sendToWhatsApp() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var course = document.getElementById("course").value;
+
+    var url = "https://wa.me/923212990468?text="
+    + "Name: " + name + "%0a"
+    + "Phone: " + phone + "%0a"
+    + "Course: " + course;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
